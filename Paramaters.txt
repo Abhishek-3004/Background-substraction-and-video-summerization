@@ -1,0 +1,27 @@
+Parameters Used:
+1. Number of Gaussians (K): 
+   The number of Gaussian distributions maintained per pixel.
+
+		K = 3 (used in model)
+  
+
+2. Learning Rate (ALPHA):
+   	Determines how quickly the model adapts to changes.
+   	Lower values make the model more stable but slower in updating.
+
+		ALPHA = 0.01 (optimal for model)
+
+3. Background Threshold (T): 0.5
+   	The cumulative weight threshold used to decide which Gaussians belong to the background.
+
+   		T = 0.4-0.5  (no significant change between 0.4-0.5)
+
+4. Initial Variance (INIT_VAR): 400
+    Initial variance assigned to a new Gaussian component. We should assign high initial variance for less noise.
+
+		INIT_VAR = 400
+   
+
+
+
+
